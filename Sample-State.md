@@ -1,46 +1,60 @@
 ```javascript 
 {
   entities: {
-    chirps: {
+    locations: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        location_name: "Borderlands Books",
+        address: "866 Valencia St San Francisco, CA 94110",
+        num_cats: 2,
+        free: true
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        location_name: "KitTea Cat Cafe",
+        address: "96 Gough St San Francisco, CA 94102",
+        num_cats: 11,
+        free: false
       },
       3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        location_name: "Fredricksen Hardware & Paint",
+        address: "3029 Fillmore St San Francisco, CA 94123",
+        num_cats: 2,
+        free: true
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        username: "cat_crazed420",
+        display_name: "Margot K.",
+        email: "margot1972@gmail.com",
+        bio: "Free cats are best cats."
       }
       23: {
         id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "caitlyn1996",
+        display_name: "Caitlyn S.",
+        email: "caitlyn@caitlyns.net",
+        bio: "KitTea regular and cat enthusiast."
       }
+    },
+  reviews: {
+     38: {
+       id: 38, 
+       user_id: 11, 
+       location_id: 1,
+       title: "Free Sphynx!!",
+       body: "It's hard to find these rare cats anywhere.",
+       rating: 5
+     }
+    42: {
+       id: 42, 
+       user_id: 9, 
+       location_id: 7,
+       title: "Lies upon lies",
+       body: "There were no cats here, or if they were they were hiding.",
+       rating: 2
     }
   },
   ui: {
@@ -48,13 +62,15 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
   session: {
     currentUser: {
-      id: 57,
-      username: "blue_hawk",
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+      id: 23,
+      username: "caitlyn1996",
+      display_name: "Caitlyn S.",
+      email: "caitlyn@caitlyns.net",
+      bio: "KitTea regular and cat enthusiast."
     }
   }
 }
