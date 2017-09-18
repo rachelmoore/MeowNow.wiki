@@ -1,3 +1,5 @@
+MeowNow, a Yelp clone, is a social media application that allows users to search for locations where public cats are available, read reviews about each location, and post their own reviews for a location. 
+
 1. New account creation, login, and guest/demo login
 2. A production README 
 3. Hosting on Heroku
