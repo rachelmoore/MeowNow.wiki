@@ -35,6 +35,7 @@
 | address         | string        | not null                       |
 | num_cats        | integer       | not null                       |
 | free            | boolean       | not null                       |
+| adoptable       | boolean       | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
