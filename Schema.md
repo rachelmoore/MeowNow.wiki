@@ -1,11 +1,50 @@
 # Database Schema
 
 ## `users`
-| column name   | data type     | details                   |
-| ------------- |---------------| --------------------------|
-| id            | integer       | not null, primary key     |
-| username      | string        | not null, indexed         |
-| email         | string        | not null, indexed, unique |
-| display_name  | string        | not null                  |
-| bio           | string        | not null                  |
+| column name     | data type     | details                       |
+| --------------- |---------------| ------------------------------|
+| id              | integer       | not null, primary key         |
+| username        | string        | not null, indexed             |
+| email           | string        | not null, indexed, unique     |
+| display_name    | string        | not null                      |
+| bio             | string        | not null                      |
+| password_digest | string        | not null                      |
+| session_token   | string        | not null, indexed, unique     |
+| created_at      | datetime      | not null                      |
+| updated_at      | datetime      | not null                      |
 
+
+## `reviews`
+| column name     | data type     | details                        |
+| --------------- |---------------| -------------------------------|
+| id              | integer       | not null, primary key          |
+| author_id       | integer       | not null, indexed, foreign_key |
+| location_id     | integer       | not null, indexed, foreign_key |
+| title           | string        | not null                       |
+| body            | string        | not null                       |
+| rating          | integer       | not null                       |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+
+## `locations`
+| column name     | data type     | details                        |
+| --------------- |---------------| -------------------------------|
+| id              | integer       | not null, primary key          |
+| location_name   | string        | not null                       |
+| address         | string        | not null                       |
+| num_cats        | integer       | not null                       |
+| free            | boolean       | not null                       |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+## `photos`
+| column name     | data type     | details                        |
+| --------------- |---------------| -------------------------------|
+| id              | integer       | not null, primary key          |
+| url             | string        | not null                       |
+| author_id       | integer       | not null, indexed, foreign_key |
+| location_id     | integer       | not null, indexed, foreign_key |
+| review_id       | integer       | not null, indexed, foreign_key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
