@@ -22,4 +22,4 @@ ___
 * `/login` - Modal in navbar
 * `/signup` - Modal in navbar
 * `/locations/:locationId` - Returns a location 
-* `/locations/{query by proximity' - Returns a list of locations depending on query parameters 
+* `/locations/{query by proximity}` - Returns a list of locations depending on query parameters 
