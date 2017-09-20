@@ -23,20 +23,16 @@
         free: true
       }
     },
-    users: {
+    cats: {
       11: {
         id: 11,
-        username: "cat_crazed420",
-        display_name: "Margot K.",
-        email: "margot1972@gmail.com",
-        bio: "Free cats are best cats."
+        location_id: 12,
+        img_url: "http://meownow.io/cats/12/otis.jpg"
       }
       23: {
         id: 23,
-        username: "caitlyn1996",
-        display_name: "Caitlyn S.",
-        email: "caitlyn@caitlyns.net",
-        bio: "KitTea regular and cat enthusiast."
+        location_id: 2,
+        img_url: "http://meownow.io/cats/2/fluffy.jpg",
       }
     },
   reviews: {
