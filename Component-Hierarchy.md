@@ -26,8 +26,8 @@
 ## Location 
  * `Main` 
     * `Information`
-    * 'Map'
-    * 'CatsIndex` 
+    * `Map`
+    * `CatsIndex` 
     * `Reviews`
 
 
