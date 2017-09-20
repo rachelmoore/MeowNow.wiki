@@ -9,8 +9,8 @@
  
 ## MainPage 
 * `Search` 
-*`Featured1`
-*`Featured2`  
+* `Featured1`
+* `Featured2`  
 
 ## NavBar  
 * `NavBar` 
