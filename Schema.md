@@ -39,13 +39,11 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-## `photos`
+## `cats`
 | column name     | data type     | details                        |
 | --------------- |---------------| -------------------------------|
 | id              | integer       | not null, primary key          |
-| url             | string        | not null                       |
-| author_id       | integer       | not null, indexed, foreign_key |
 | location_id     | integer       | not null, indexed, foreign_key |
-| review_id       | integer       | not null, indexed, foreign_key |
+| img_url         | string        | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
