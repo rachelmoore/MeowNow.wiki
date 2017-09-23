@@ -32,7 +32,7 @@
 | --------------- |---------------| -------------------------------|
 | id              | integer       | not null, primary key          |
 | location_name   | string        | not null                       |
-| street address  | string        | not null                       |
+| street_address  | string        | not null                       |
 | city            | string        | not null                       |
 | state           | string        | not null                       |
 | latitude        | float         |                                |
