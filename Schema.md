@@ -35,11 +35,14 @@
 | street_address  | string        | not null                       |
 | city            | string        | not null                       |
 | state           | string        | not null                       |
+| phone           | integer       | not null                       |
+| website         | string        | not null                       |
 | latitude        | float         |                                |
 | longitude       | float         |                                |
 | num_cats        | integer       | not null                       |
-| free            | boolean       | not null                       |
-| adoptable       | boolean       | not null                       |
+| free            | string        | not null                       |
+| adoptable       | string        | not null                       |
+| img_url         | string        | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
